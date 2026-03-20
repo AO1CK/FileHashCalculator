@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" build-on-make="true" name="FileHashCalculator:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/FileHashCalculator_jar</output-path>
+    <root id="archive" name="FileHashCalculator.jar">
+      <element id="module-output" name="FileHashCalculator" />
+    </root>
+  </artifact>
+</component>
